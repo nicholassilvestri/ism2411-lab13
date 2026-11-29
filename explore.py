@@ -7,7 +7,7 @@
 
 #---Exercise 1: Load it---
 import pandas as pd
-df=pd.read_csv('retail_sales.csv')
+df=pd.read_csv('data/retail_sales.csv')
 print("\nExercise 1: Load it")
 print(df.head())
 print("Shape:", df.shape)
@@ -53,5 +53,5 @@ print(selected_columns.head())
 
 #---Exercise 8: Save---
 print("\nExercise 8: Save")
-df.to_csv('explored.csv', index=False)
+df.to_csv('data/explored.csv', index=False)
 print("Successfully saved explored.csv")
